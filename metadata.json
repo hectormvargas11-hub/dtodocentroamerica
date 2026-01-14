@@ -1,0 +1,7 @@
+{
+  "name": "DTodo Corporate Platform",
+  "description": "B2B portal for DTodo, featuring integrated logistics (Blue) and commercial distribution (Orange) units with a modern, professional split-screen interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
